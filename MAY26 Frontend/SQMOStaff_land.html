@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SQMO Accreditation Portal</title>
+
+<link rel="stylesheet" href="SQMOStaff_land.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div id="header">
+    <img src="XU_header.png" alt="XU_Logo">
+    <button id="menuBtn">☰</button>
+</div>
+
+<div class="page_name">
+    <h1>Programs</h1>
+    <p>Select a program to continue</p>
+</div>
+
+<div id="programs"></div>
+
+<div id="overlay"></div>
+
+<!-- SIDEBAR -->
+<div id="sidebar">
+    <div id="profile">
+        <div class="profile-avatar">
+            <i class="fa-solid fa-user"></i>
+        </div>
+        <h3>Someone's Name</h3>
+        <p>SQMO Staff</p>
+    </div>
+
+    <hr class="sidebar-divider">
+
+    <div id="menu">
+        <a href="#" id="adminModeBtn">
+            <i class="fa-solid fa-shield"></i> Admin Mode
+        </a>
+
+        <a href="SQMOStaff_AM.html">
+            <i class="fa-solid fa-user-group"></i> Account Management
+        </a>
+
+        <a href="Landing_Page.html" class="logout-link">
+            <i class="fa-solid fa-right-from-bracket"></i> Log Out
+        </a>
+    </div>
+</div>
+
+<!-- POPUP MODAL -->
+<div id="programModal" class="modal">
+    <div class="modal-box">
+
+        <h3 id="modalTitle">Program</h3>
+
+        <!-- THIS IS WHERE ALL PROGRAM INPUTS GO -->
+        <div id="modalDynamicList"></div>
+
+        <!-- ADD NEW INPUT FIELD -->
+        <button id="addFieldBtn" type="button">+ Add Program</button>
+
+        <div class="modal-actions">
+            <button id="saveProgram">Save</button>
+            <button id="cancelProgram">Cancel</button>
+        </div>
+
+    </div>
+</div>
+
+<div id="deleteModal" class="modal">
+    <div class="modal-box">
+
+        <h3>Delete Program Group</h3>
+
+        <p style="font-size:14px;color:#666;">
+            Are you sure you want to delete this program group?
+        </p>
+
+        <div id="deleteProgramPreview"></div>
+
+        <div class="modal-actions">
+
+            <button id="confirmDelete"
+            style="background:#e60000;color:white;">
+                Delete
+            </button>
+
+            <button id="cancelDelete">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+</div>
+
+<script src="SQMOStaff_land.js"></script>
+
+</body>
+</html>

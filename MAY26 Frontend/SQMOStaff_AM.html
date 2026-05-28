@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account Management — QMO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="SQMOStaff_AM.css">
+</head>
+
+<body>
+
+<div id="header">
+    <img src="XU_header.png" alt="XU Logo">
+    <button id="menuBtn">☰</button>
+</div>
+
+<div class="page_name">
+    <h1>Account Management</h1>
+    <p>Quality Management Office</p>
+</div>
+
+<div class="main-content">
+
+    <!-- ACCREDITORS -->
+    <div class="account-card">
+
+        <div class="card-header">
+            <div class="card-icon blue">🏛</div>
+            <div>
+                <h2>Accreditors & XU Admin</h2>
+                <p>Manage accreditor access</p>
+            </div>
+        </div>
+
+        <div class="card-body">
+
+            <div class="input-row">
+
+                <select id="programSelect">
+                    <option disabled selected>Program</option>
+                </select>
+
+                <button class="btn-add" id="addAccountBtnAccreditor">+</button>
+
+            </div>
+
+            <div class="list-header">
+                <div>Account List</div>
+                <button id="sortBtnAccreditor" class="btn-sort">Recent</button>
+            </div>
+
+            <ul id="accountListAccreditor"></ul>
+
+        </div>
+    </div>
+
+    <!-- SQMO -->
+    <div class="account-card">
+
+        <div class="card-header">
+            <div class="card-icon gold">🔑</div>
+            <div>
+                <h2>SQMO Staff</h2>
+                <p>Manage portal access</p>
+            </div>
+        </div>
+
+        <div class="card-body">
+
+            <div class="input-row">
+                <button class="btn-add gold-btn" id="addAccountBtnSQMO">+</button>
+            </div>
+
+            <div class="list-header">
+                <div>Account List</div>
+                <button id="sortBtnSQMO" class="btn-sort">Recent</button>
+            </div>
+
+            <ul id="accountListSQMO"></ul>
+
+        </div>
+    </div>
+
+</div>
+
+<!-- MODAL -->
+<div id="accountModal">
+    <div class="modal-box">
+
+        <h2>Add Account</h2>
+
+        <div class="modal-fields">
+            <input id="modalName" placeholder="User name">
+            <input id="modalEmail1" placeholder="Email 1">
+            <input id="modalEmail2" placeholder="Email 2">
+
+            <!-- ✅ NEW DROPDOWN -->
+            <select id="modalRole">
+                <option value="accreditor">Accreditor</option>
+                <option value="xuadmin">XU Admin</option>
+            </select>
+        </div>
+
+        <div class="modal-actions">
+            <button id="cancelModal">Cancel</button>
+            <button id="saveModal">Save</button>
+        </div>
+
+    </div>
+</div>
+
+<div id="overlay"></div>
+
+<!-- SIDEBAR (UNCHANGED) -->
+<div id="sidebar">
+    <div id="profile">
+        <div class="profile-avatar"><i class="fa-solid fa-user"></i></div>
+        <h3>Someone's Name</h3>
+        <p>SQMO Staff</p>
+    </div>
+
+    <hr class="sidebar-divider">
+
+    <div id="menu">
+        <a href="SQMOStaff_land.html"><i class="fa-solid fa-house"></i>Landing Page</a>
+        <a href="Landing_Page.html" class="logout-link"><i class="fa-solid fa-right-from-bracket"></i>Log Out</a>
+    </div>
+</div>
+
+<script src="SQMOStaff_AM.js"></script>
+
+</body>
+</html>
